@@ -1,0 +1,535 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+.box1 {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    overflow: hidden;
+}
+.box2 {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+}
+.box3 h2,
+.box24 h2 {
+    font-size: 23px;
+    color: #333;
+}
+.box3 span,
+.box24 span {
+    color: #365b9b;
+    font-size: 30px;
+}
+.box4 {
+    display: flex;
+    gap: 30px;
+}
+.box4 a,
+.box5 a {
+    text-decoration: none;
+    color: #555;
+    font-size: 13px;
+}
+.box5 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.box5 button,
+.box9 button:first-child {
+    background: #8bac3e;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    cursor: pointer;
+}
+.box6 {
+    display: none;
+}
+.box7 {
+    width: 100%;
+    max-width: 1180px;
+    min-height: 420px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 30px;
+    background-image: url("https://www.transparenttextures.com/patterns/food.png");
+    background-size: 250px;
+}
+.box8 {
+    width: 48%;
+}
+.box8 h1 {
+    color: #8bac3e;
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+.box8 p {
+    max-width: 450px;
+    font-size: 14px;
+    color: #777;
+    line-height: 1.7;
+}
+.box9 {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+.box9 button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.box9 button:last-child {
+    background: #f2f2f2;
+}
+.box10 {
+    width: 48%;
+    height: 350px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box10 > img {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 35px #ddd;
+}
+.box11 {
+    position: absolute;
+    bottom: 15px;
+    left: 5px;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 5px 20px #ddd;
+}
+.box11 img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.box11 h5 {
+    font-size: 12px;
+}
+.box11 p {
+    font-size: 10px;
+    color: #999;
+}
+.box11 span {
+    color: #f5a623;
+    font-size: 11px;
+}
+.box12 {
+    width: 100%;
+    max-width: 1180px;
+    margin: 25px auto 0;
+    padding: 25px 30px;
+}
+.box13 h2,
+.box18 h2 {
+    font-size: 27px;
+    color: #333;
+}
+.box13 h3,
+.box18 h3 {
+    color: #8bac3e;
+    font-size: 23px;
+    margin-top: 3px;
+}
+.box14 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin-top: 30px;
+}
+.box15 {
+    height: 115px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: #effbea;
+}
+.box15:nth-child(2) {
+    background: #e9f5f7;
+}
+.box15:nth-child(3) {
+    background: #eeeeff;
+}
+.box15:nth-child(4) {
+    background: #f9edf3;
+}
+.box15:nth-child(5) {
+    background: #f4f8df;
+}
+.box15 img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+.box15 h4 {
+    font-size: 13px;
+}
+.box15 p {
+    font-size: 11px;
+}
+.box16 {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+.box16 button,
+.box21 button {
+    border: none;
+    border-radius: 25px;
+    background: #8bac3e;
+    color: white;
+    padding: 11px 18px;
+    cursor: pointer;
+}
+.box17 {
+    width: 100%;
+    max-width: 1180px;
+    margin: 50px auto 0;
+    padding: 25px 30px;
+}
+.box19 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+.box20 {
+    min-height: 180px;
+    padding: 18px;
+    border-radius: 12px;
+    background: #e9f5f7;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+}
+.box20:nth-child(3),
+.box20:nth-child(8) {
+    background: #eeeeff;
+}
+.box20:nth-child(4) {
+    background: #f9edf3;
+}
+.box20:nth-child(5) {
+    background: #effbea;
+}
+.box20:nth-child(6),
+.box20:nth-child(7) {
+    background: #f4f8df;
+}
+.box20 img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 10px;
+}
+.box20 h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.box20 p {
+    font-size: 12px;
+    color: #8bac3e;
+    margin-bottom: 5px;
+}
+.box20 span {
+    color: #e9a13b;
+    font-size: 13px;
+}
+.box21 {
+    text-align: center;
+    margin-top: 35px;
+}
+.box22 {
+    width: 100%;
+    max-width: 1100px;
+    margin: 150px auto 20px;
+    padding: 30px;
+    background: #f7fcf5;
+    border-radius: 15px;
+}
+.box23 {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 35px;
+}
+.box24 p,
+.box27 p {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #777;
+    margin-top: 15px;
+}
+.box25 {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    color: #8bac3e;
+}
+.box26 h4,
+.box27 h4 {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+.box26 p {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 12px;
+}
+.box28 {
+    display: flex;
+    margin-top: 12px;
+}
+.box28 input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 5px 0 0 5px;
+}
+.box28 button {
+    background: #8bac3e;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.box29 {
+    text-align: center;
+    font-size: 10px;
+    color: #999;
+    margin-top: 45px;
+}
+.box30 {
+    display: none;
+}
+@media (max-width: 768px) {
+    .box1 {
+        max-width: 500px;
+    }
+    .box2 {
+        height: 65px;
+        padding: 0 20px;
+    }
+    .box3 h2 {
+        font-size: 19px;
+    }
+    .box4,
+    .box5 {
+        display: none;
+    }
+    .box6 {
+        display: block;
+        font-size: 25px;
+    }
+    .box7 {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 20px;
+        min-height: auto;
+        gap: 15px;
+    }
+    .box8 {
+        width: 100%;
+    }
+    .box8 h1 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+    .box8 p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+    .box9 {
+        margin-top: 15px;
+    }
+    .box9 button {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+    .box10 {
+        width: 100%;
+        height: 180px;
+    }
+    .box10 > img {
+        width: 145px;
+        height: 145px;
+    }
+    .box11 {
+        left: 25%;
+        bottom: 0;
+        padding: 8px;
+    }
+    .box11 img {
+        width: 30px;
+        height: 30px;
+    }
+    .box11 h5 {
+        font-size: 9px;
+    }
+    .box11 p {
+        font-size: 8px;
+    }
+    .box12 {
+        padding: 25px 20px;
+        margin-top: 20px;
+    }
+    .box13 h2,
+    .box18 h2 {
+        font-size: 16px;
+    }
+    .box13 h3,
+    .box18 h3 {
+        font-size: 15px;
+    }
+    .box14 {
+        display: flex;
+        overflow-x: auto;
+        gap: 7px;
+        margin-top: 15px;
+        scrollbar-width: none;
+    }
+    .box14::-webkit-scrollbar {
+        display: none;
+    }
+    .box15 {
+        min-width: 125px;
+        height: 85px;
+    }
+    .box15 img {
+        width: 27px;
+        height: 27px;
+    }
+    .box15 h4 {
+        font-size: 10px;
+    }
+    .box15 p {
+        font-size: 9px;
+    }
+    .box16 {
+        display: none;
+    }
+    .box17 {
+        padding: 20px;
+        margin-top: 20px;
+    }
+    .box19 {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 20px;
+    }
+    .box20 {
+        width: 100%;
+        min-height: 140px;
+        padding: 15px;
+    }
+    .box20 img {
+        width: 65px;
+        height: 65px;
+    }
+    .box20 h3 {
+        font-size: 13px;
+    }
+    .box20 p {
+        font-size: 11px;
+    }
+    .box20 span {
+        font-size: 11px;
+    }
+    .box21 {
+        display: none;
+    }
+    .box22 {
+        margin: 35px auto 0;
+        padding: 25px 20px 70px;
+        border-radius: 0;
+    }
+    .box23 {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .box24 p {
+        max-width: 250px;
+    }
+    .box26 h4,
+    .box27 h4 {
+        margin-bottom: 12px;
+    }
+    .box29 {
+        margin-top: 30px;
+        font-size: 8px;
+    }
+    .box30 {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 55px;
+        background: white;
+        justify-content: space-around;
+        align-items: center;
+        border-top: 1px solid #eee;
+        z-index: 100;
+    }
+    .box30 div {
+        text-align: center;
+        font-size: 18px;
+        color: #777;
+    }
+    .box30 p {
+        font-size: 9px;
+    }
+}
+@media (max-width: 380px) {
+    .box8 h1 {
+        font-size: 23px;
+    }
+    .box10 > img {
+        width: 130px;
+        height: 130px;
+    }
+    .box11 {
+        left: 18%;
+    }
+    .box20 {
+        min-height: 130px;
+    }
+
+}
